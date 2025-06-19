@@ -6,3 +6,4 @@ Leave a message if you have questions. For now, you can view the very limited in
 ## General
 - [[Functions]] - Functions available for use in your gambits.
 - [[Symbols]] - Top-level symbols available for use in your gambits. Note that use of certain functions will make additional symbols available to you within a given action.
+- [[Types]] - Various reusable data types provided by Gambit.
