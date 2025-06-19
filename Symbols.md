@@ -7,7 +7,7 @@ The following is a listing of the top-level symbols available for use in your ga
   - _**bt** (mob)_ - The mob that you are currently engaged with. Usually  (but not always) the same as `<bt>` in-game.
   - _**const** (table)_
   - _**constants** (table)_
-  - _**cursor** (mob)_ - The "mob" that your in-game target cursor is currently positioned on.
+  - _**cursor** (mob)_ - The mob that your in-game target cursor is currently positioned on.
   - _**game_info** (table)_
   - _**game_time** (table)_
   - _**jobPoints** (number)_
