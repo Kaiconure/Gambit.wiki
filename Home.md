@@ -4,4 +4,5 @@ This documentation is severely lacking. I'll be working on getting it up to spee
 Leave a message if you have questions. For now, you can view the very limited information I have below.
 
 ## General
-- [[Functions]]
+- [[Functions]] - Functions available for use in your gambits.
+- [[Symbols]] - Top-level symbols available for use in your gambits. Note that use of certain functions will make additional symbols available to you within a given action.
