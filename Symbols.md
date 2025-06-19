@@ -9,7 +9,17 @@ The following is a listing of the top-level symbols available for use in your ga
   - _**constants** (table)_
   - _**cursor** (mob)_ - The mob that your in-game target cursor is currently positioned on.
   - _**game_info** (table)_
-  - _**game_time** (table)_
+  - _**game_time** (table)_ - A table with the following properties available:
+
+    - `day` - The id of the current day. Refer to days.lua.
+    - `day_element` - One of `Fire`, `Ice`, `Wind`, `Earth`, `Lightning`, `Water`, `Light`, or `Dark`. Refer to elements.lua.
+    - `day_name` - The name of the current Vana'diel day (`Firesday`, `Earthsday`, `Watersday`, `Windsday`, `Iceday`, `Lightningday`, `Lightsday`, or 
+`Darksday`). Refer to days.lua.
+    - `hour` - The current Vana'diel hour.
+    - `minute` - The minute within the current Vana'diel hour.
+    - `tomorrow` - The id of the next day after today (tomorrow). Refer to days.lua.
+    - `yesterday` - The id of the day before today (yesterday). Refer to days.lua.
+
   - _**jobPoints** (number)_ - The number of job points you have. This has the potential to be unreliable immediately after an addon load (`//lua r gambit`), as it is dependent on a network packet.
   - _**me** (mob)_ - This is a reference to yourself.
   - _**meritPoints** (number)_ - The number of merit points you have. This has the potential to be unreliable immediately after an addon load (`//lua r gambit`), as it is dependent on a network packet.
@@ -17,7 +27,7 @@ The following is a listing of the top-level symbols available for use in your ga
   - _**mobTime** (number)_
   - _**moon_phase** (table)_
   - _**moon_phase_id** (number)_
-  - _**moon_phase_name** (table)_ - One of `New Moon`, `Waxing Crescent`, `First Quarter Moon`, `Waxing Gibbous`, `Full Moon`, `Waning Gibbous`, `Last Quarter Moon`, or `Waning Crescent`.
+  - _**moon_phase_name** (table)_ - One of `New Moon`, `Waxing Crescent`, `First Quarter Moon`, `Waxing Gibbous`, `Full Moon`, `Waning Gibbous`, `Last Quarter Moon`, or `Waning Crescent`. Refer to moon_phases.lua.
   - _**p0-p5** (table)_
   - _**party_count** (number)_ - The number of members in your party (including trusts). This will result in `1` if you are playing solo.
   - _**party_leader** (mob)_ - The leader of your party. This will always be you (`me`) when playing solo.
@@ -32,7 +42,7 @@ The following is a listing of the top-level symbols available for use in your ga
   - _**time** (number)_
   - _**vars** (table)_
   - _**weather** (table)_
-  - _**weather_element** (string)_ - One of `Fire`, `Ice`, `Wind`, `Earth`, `Lightning`, `Water`, `Light`, `Dark`, or `None`.
+  - _**weather_element** (string)_ - One of `Fire`, `Ice`, `Wind`, `Earth`, `Lightning`, `Water`, `Light`, `Dark`, or `None`. Refer to elements.lua.
   - _**weather_id** (number)_
   - _**zone** (table)_
   - _**zone_id** (number)_
