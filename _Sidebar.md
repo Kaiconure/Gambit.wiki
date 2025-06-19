@@ -1,2 +1,3 @@
+### Hot Links
 - [[Functions]]
 - [[Symbols]]
