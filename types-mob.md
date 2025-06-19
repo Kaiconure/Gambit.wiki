@@ -3,7 +3,7 @@
 ### Description
 This model represents what Windower calls a mob, which is any in-game entity.
 
-Certain fields are only available to yourself or party/alliance members. These fields will be marked as `self` or `member` as appropriate, and anything available on party members is also available on yourself.
+Certain fields are only available to yourself, party/alliance members, or trusts. These fields will be marked as `self`, `member`, or `trust` as appropriate, and anything available on party members is also available on yourself.
 
 Fields not marked as either `self` or `member` are available on any mob instance.
 
@@ -19,10 +19,12 @@ Fields not marked as either `self` or `member` are available on any mob instance
 - `is_dead` _boolean_ - A flag indicating whether the mob is dead.
 - `is_engaged` _boolean_ - A flag indicating whether the mob is engaged in combat.
 - `is_idle` _boolean_ - A flag indicating whether the mob is idle (standing without a weapon drawn).
+- `is_magic_trust` _boolean_ - `trust` A flag indicating whether the mob is a trust with a job that can use magic.
 - `is_mastered` _boolean_ - `self` A flag indicating whether you have mastered your current job.
 - `is_me` _boolean_ - A flag indicating whether the mob is you.
 - `is_mob` _boolean_ - A flag indicating whether the mob is a traditional "mob", i.e. something you could potentially engage with in normal battle.
 - `is_mounted` _boolean_ - A flag indicating whether the mob is mounted.
+- `is_non_interactive` _boolean_ - `trust` A flag indicating whether the mob is a trust who cannot be directly interacted with, such as Kupofried.
 - `is_player` _boolean_ - A flag indicating whether the mob is a player.
 - `is_resting` _boolean_ - A flag indicating whether the mob is resting.
 - `is_trust` _boolean_ - A flag indicating whether the mob is a trust.
