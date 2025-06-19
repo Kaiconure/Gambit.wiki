@@ -3,7 +3,7 @@ The following is a listing of the top-level symbols available for use in your ga
 
   - _**a10-a15** (mob)_ - Alliance #1, members 0-5. Only available when you have an alliance.
   - _**a20-a25** (mob)_ - Alliance #2, members 0-5. Only available when you have an alliance with two other parties.
-  - _**actionType** (string)_
+  - _**actionType** (string)_ - The type of action currently being executed. This will be either `idle`, `pull`, `battle`, `resting`, `mounted`, or `dead`.
   - _**bt** (mob)_ - The mob that you are currently engaged with. Usually  (but not always) the same as `<bt>` in-game.
   - _**const** (table)_
   - _**constants** (table)_
