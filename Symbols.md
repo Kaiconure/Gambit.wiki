@@ -31,13 +31,15 @@ The following is a listing of the top-level symbols available for use in your ga
   - _**p0-p5** (table)_
   - _**party_count** (number)_ - The number of members in your party (including trusts). This will result in `1` if you are playing solo.
   - _**party_leader** (mob)_ - The leader of your party. This will always be you (`me`) when playing solo.
-  - _**party_weapon_skill** (table)_ - The weapon skill that is active on on your current target, if it's still within the skillchaining window.
+  - _**party_weapon_skill** (table)_ - The weapon skill that is active on your current target, if it's still within the skillchaining window. This is set only when detected via a variant of the `partyUsingWeaponSkill` function.
+    - `name` - The name of the weapon skill, such as `Tachi: Kasha`, `Ascetic's Fury`, or `Savage Blade`.
+    - `skillchains` - The list of skillchain elements associated with this weapon skill, as shown in the description.
   - _**pet** (mob)_ - Your pet/avatar/puppet/luopan, if any.
   - _**pinfo** (table)_
   - _**self** (mob)_ - Yourself. The same as `me`.
   - _**settings** (table)_
-  - _**skillchain** (table)_ - The skillchain that is active on your current target, if any.
-  - _**skillchain_trigger_time** (number)_ - Relative to `time` below, this represents the instant at which the most recent skillchain was fired. If there is no active skillchain, it will be 0.
+  - _**skillchain** (table)_ - The skillchain that is active on your current target, if any. This is set only when using a variant of the `skillchaining` function.
+    - `name` - The name of the skillchain, such as `Light`, `Darkness`, or `Fusion`.
   - _**state_time** (number)_ - The number of seconds Gambit has been in the current action state (`battle`, `pull`, etc).
   - _**strategy** (string)_
   - _**t** (mob)_ - The mob that you are currently engaged with  (_not_ the same as `<t>` in-game; more closely related to `<bt>`). May be used interchangeably with `bt`. In Gambit, the `cursor` symbol is most closely related to `<t>`.
