@@ -1,8 +1,8 @@
 # Symbols
 The following is a listing of the top-level symbols available for use in your gambits._**
 
-  - _**a10-a15** (mob)_
-  - _**a20-a25** (mob)_
+  - _**a10-a15** (mob)_ - Alliance #1, members 0-5. Only available when you have an alliance.
+  - _**a20-a25** (mob)_ - Alliance #2, members 0-5. Only available when you have an alliance with two other parties.
   - _**actionType** (string)_
   - _**bt** (mob)_ - The mob that you are currently engaged with. Usually  (but not always) the same as `<bt>` in-game.
   - _**const** (table)_
@@ -10,22 +10,19 @@ The following is a listing of the top-level symbols available for use in your ga
   - _**cursor** (mob)_ - The mob that your in-game target cursor is currently positioned on.
   - _**game_info** (table)_
   - _**game_time** (table)_
-  - _**jobPoints** (number)_
-  - _**me** (mob)_
-  - _**meritPoints** (number)_
+  - _**jobPoints** (number)_ - The number of job points you have. This has the potential to be unreliable immediately after an addon load (`//lua r gambit`), as it is dependent on a network packet.
+  - _**me** (mob)_ - This is a reference to yourself.
+  - _**meritPoints** (number)_ - The number of merit points you have. This has the potential to be unreliable immediately after an addon load (`//lua r gambit`), as it is dependent on a network packet.
   - _**mob_time** (number)_
   - _**mobTime** (number)_
   - _**moon_phase** (table)_
   - _**moon_phase_id** (number)_
   - _**p0-p5** (table)_
-  - _**party** (table)_
-  - _**party1_count** (number)_
-  - _**party1_trusts** (table)_
-  - _**party_count** (number)_
-  - _**party_leader** (mob)_
-  - _**pet** (mob)_
+  - _**party_count** (number)_ - The number of members in your party (including trusts). This will result in `1` if you are playing solo.
+  - _**party_leader** (mob)_ - The leader of your party. This will always be you (`me`) when playing solo.
+  - _**pet** (mob)_ - Your pet/avatar/puppet/luopan, if any.
   - _**pinfo** (table)_
-  - _**player** (mob)_
+  - _**self** (mob)_ - Yourself. The same as `me`.
   - _**settings** (table)_
   - _**skillchain_trigger_time** (number)_
   - _**state_time** (number)_
