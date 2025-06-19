@@ -10,7 +10,6 @@ The following is a listing of the top-level symbols available for use in your ga
   - **cursor** _[[mob|types/mob]]_ - The mob that your in-game target cursor is currently positioned on.
   - **game_info** _table_
   - **game_time** _table_ - A table with the following properties available:
-
     - `day` - The id of the current day. Refer to days.lua.
     - `day_element` - One of `Fire`, `Ice`, `Wind`, `Earth`, `Lightning`, `Water`, `Light`, or `Dark`. Refer to elements.lua.
     - `day_name` - The name of the current Vana'diel day (`Firesday`, `Earthsday`, `Watersday`, `Windsday`, `Iceday`, `Lightningday`, `Lightsday`, or 
@@ -19,7 +18,6 @@ The following is a listing of the top-level symbols available for use in your ga
     - `minute` - The minute within the current Vana'diel hour.
     - `tomorrow` - The id of the next day after today (tomorrow). Refer to days.lua.
     - `yesterday` - The id of the day before today (yesterday). Refer to days.lua.
-
   - **jobPoints** _number_ - The number of job points you have. This has the potential to be unreliable immediately after an addon load (`//lua r gambit`), as it is dependent on a network packet.
   - **me** _[[mob|types/mob]]_ - This is a reference to yourself.
   - **meritPoints** _number_ - The number of merit points you have. This has the potential to be unreliable immediately after an addon load (`//lua r gambit`), as it is dependent on a network packet.
