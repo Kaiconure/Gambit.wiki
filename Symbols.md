@@ -31,10 +31,12 @@ The following is a listing of the top-level symbols available for use in your ga
   - _**p0-p5** (table)_
   - _**party_count** (number)_ - The number of members in your party (including trusts). This will result in `1` if you are playing solo.
   - _**party_leader** (mob)_ - The leader of your party. This will always be you (`me`) when playing solo.
+  - _**party_weapon_skill** (table)_ - The weapon skill that is active on on your current target, if it's still within the skillchaining window.
   - _**pet** (mob)_ - Your pet/avatar/puppet/luopan, if any.
   - _**pinfo** (table)_
   - _**self** (mob)_ - Yourself. The same as `me`.
   - _**settings** (table)_
+  - _**skillchain** (table)_ - The skillchain that is active on your current target, if any.
   - _**skillchain_trigger_time** (number)_ - Relative to `time` below, this represents the instant at which the most recent skillchain was fired. If there is no active skillchain, it will be 0.
   - _**state_time** (number)_ - The number of seconds Gambit has been in the current action state (`battle`, `pull`, etc).
   - _**strategy** (string)_
