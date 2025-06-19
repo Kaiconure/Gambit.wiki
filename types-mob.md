@@ -23,7 +23,7 @@ Fields not marked as either `self` or `member` are available on any mob instance
 - `main_job` _string_ - `self` The three-letter code for your main job (WAR, DRG, etc).
 - `main_job_level` _number_ - `self` Your main job level.
 - `mp` _number_ - `member` The absolute amount of MP remaining
-- `mpp` _number_ - The remaining MP percent, a whole number from 0 to 100 inclusive.
+- `mpp` _number_ - `member` The remaining MP percent, a whole number from 0 to 100 inclusive.
 - `name` _string_ - The display name of this mob.
 - `sub_job` _string_ - `self` The three-letter code for your subjob (DRK, SAM, etc). This will be nil if you have no subjob.
 - `sub_job_level` _number_ - `self` Your subjob level. This will be nil if you have no subjob.
