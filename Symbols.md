@@ -17,6 +17,7 @@ The following is a listing of the top-level symbols available for use in your ga
   - _**mobTime** (number)_
   - _**moon_phase** (table)_
   - _**moon_phase_id** (number)_
+  - _**moon_phase_name** (table)_ - One of `New Moon`, `Waxing Crescent`, `First Quarter Moon`, `Waxing Gibbous`, `Full Moon`, `Waning Gibbous`, `Last Quarter Moon`, or `Waning Crescent`.
   - _**p0-p5** (table)_
   - _**party_count** (number)_ - The number of members in your party (including trusts). This will result in `1` if you are playing solo.
   - _**party_leader** (mob)_ - The leader of your party. This will always be you (`me`) when playing solo.
@@ -31,7 +32,7 @@ The following is a listing of the top-level symbols available for use in your ga
   - _**time** (number)_
   - _**vars** (table)_
   - _**weather** (table)_
-  - _**weather_element** (string)_
+  - _**weather_element** (string)_ - One of `Fire`, `Ice`, `Wind`, `Earth`, `Lightning`, `Water`, `Light`, `Dark`, or `None`.
   - _**weather_id** (number)_
   - _**zone** (table)_
   - _**zone_id** (number)_
