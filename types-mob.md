@@ -12,9 +12,20 @@ Fields not marked as either `self` or `member` are available on any mob instance
 - `hpp` _number_ - The remaining HP percent, a whole number from 0 to 100 inclusive.
 - `id` _number_ - The unique id of the mob.
 - `index` _number_ - The unique index of the mob within the zone, sometimes referred to as "Hex ID".
+- `is_crafting` _boolean_ - A flag indicating whether the mob is currently crafting.
+- `is_cutscene` _boolean_ - A flag indicating whether the mob is viewing a cutscene.
+- `is_dead` _boolean_ - A flag indicating whether the mob is dead.
+- `is_engaged` _boolean_ - A flag indicating whether the mob is engaged in combat.
+- `is_engaged` _boolean_ - A flag indicating whether the mob is mounted.
+- `is_idle` _boolean_ - A flag indicating whether the mob is idle (standing without a weapon drawn).
+- `is_resting` _boolean_ - A flag indicating whether the mob is resting.
 - `main_job` _string_ - `self` The three-letter code for your main job (WAR, DRG, etc).
 - `mp` _number_ - `member` The absolute amount of MP remaining
 - `mpp` _number_ - The remaining MP percent, a whole number from 0 to 100 inclusive.
 - `name` _string_ - The display name of this mob.
 - `sub_job` _string_ - `self` The three-letter code for your subjob (DRK, SAM, etc). 
+- `tp` _number_ - `member` The amount of TP.
+- `x` _number_ - The X component of the mob's position in the zone.
+- `y` _number_ - The Y component of the mob's position in the zone.
+- `z` _number_ - The Z component of the mob's position in the zone.
 
