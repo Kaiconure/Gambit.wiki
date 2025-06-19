@@ -1,5 +1,3 @@
-### Hot Links
+### Navigation
 - [[Functions]]
 - [[Symbols]]
-
-Return to [[wiki home|home]]
