@@ -9,6 +9,7 @@ Fields not marked as either `self` or `member` are available on any mob instance
 
 ### Fields
 - `distance` _number_ - The actual distance from yourself to the mob. Note that unlike the Windower default, this is _not_ the distance squared.
+- `distance_z` _number_ - The vertical distance from yourself to the mob.
 - `heading` _number_ - The mob's heading (the direction it is facing), in radians.
 - `hp` _number_ - `member` The absolute amount of HP remaining.
 - `hpp` _number_ - The remaining HP percent, a whole number from 0 to 100 inclusive.
@@ -37,6 +38,7 @@ Fields not marked as either `self` or `member` are available on any mob instance
 - `mp` _number_ - `member` The absolute amount of MP remaining
 - `mpp` _number_ - `member` The remaining MP percent, a whole number from 0 to 100 inclusive.
 - `name` _string_ - The display name of this mob.
+- `offset_z` _number_ - The _signed_ distance from yourself to the mob. Positive values mean the mob is higher than you, negative values mean the mob is lower than you.
 - `sub_job` _string_ - `self` The three-letter code for your subjob (DRK, SAM, etc). This will be nil if you have no subjob.
 - `sub_job_level` _number_ - `self` Your subjob level. This will be nil if you have no subjob.
 - `target_index` _number_ - The index of the mob that this mob is targeting. This could be nil or 0 if the mob has no target.
