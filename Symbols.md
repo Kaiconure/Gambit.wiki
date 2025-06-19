@@ -1,43 +1,42 @@
-# Symbols
-The following is a listing of the top-level symbols available for use in your gambits.
-
- - a10-a15 (table)
- - a20-a25 (table)
- - actionType (string)
- - battleScope (number)
- - bt (table)
- - const (table)
- - constants (table)
- - cursor (table)
- - game_info (table)
- - game_time (table)
- - jobPoints (number)
- - me (table)
- - meritPoints (number)
- - mob_time (number)
- - mobTime (number)
- - moon_phase (table)
- - moon_phase_id (number)
- - p0-p5 (table)
- - party (table)
- - party1_count (number)
- - party1_trusts (table)
- - party_count (number)
- - party_leader (table)
- - pet (table)
- - pinfo (table)
- - player (table)
- - settings (table)
- - skillchain_trigger_time (number)
- - state_time (number)
- - strategy (string)
- - t (table)
- - time (number)
- - vars (table)
- - weather (table)
- - weather_element (string)
- - weather_id (number)
- - zone (table)
- - zone_id (number)
- - zone_name (string)
- - zone_search (string)
+# Symbols_**
+The following is a listing of the top-level symbols available for use in your gambits._**
+_**
+  - **_a10-a15 (table)_**
+  - **_a20-a25 (table)_**
+  - **_actionType (string)_**
+  - **_bt (table)_** - The mob that you are currently engaged with. Usually (but not always) the same as `<bt>` in-game.
+  - **_const (table)_**
+  - **_constants (table)_**
+  - **_cursor (table)_** - The "mob" that your in-game target cursor is currently positioned on.
+  - **_game_info (table)_**
+  - **_game_time (table)_**
+  - **_jobPoints (number)_**
+  - **_me (table)_**
+  - **_meritPoints (number)_**
+  - **_mob_time (number)_**
+  - **_mobTime (number)_**
+  - **_moon_phase (table)_**
+  - **_moon_phase_id (number)_**
+  - **_p0-p5 (table)_**
+  - **_party (table)_**
+  - **_party1_count (number)_**
+  - **_party1_trusts (table)_**
+  - **_party_count (number)_**
+  - **_party_leader (table)_**
+  - **_pet (table)_**
+  - **_pinfo (table)_**
+  - **_player (table)_**
+  - **_settings (table)_**
+  - **_skillchain_trigger_time (number)_**
+  - **_state_time (number)_**
+  - **_strategy (string)_**
+  - **_t (table)_** - The mob that you are currently engaged with (_not_ the same as `<t>` in-game; more closely related to `<bt>`). May be used interchangeably with `bt`. In Gambit, the `cursor` symbol is most closely related to `<t>`.
+  - **_time (number)_**
+  - **_vars (table)_**
+  - **_weather (table)_**
+  - **_weather_element (string)_**
+  - **_weather_id (number)_**
+  - **_zone (table)_**
+  - **_zone_id (number)_**
+  - **_zone_name (string)_**
+  - **_zone_search (string)_**
