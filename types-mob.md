@@ -19,11 +19,14 @@ Fields not marked as either `self` or `member` are available on any mob instance
 - `is_engaged` _boolean_ - A flag indicating whether the mob is mounted.
 - `is_idle` _boolean_ - A flag indicating whether the mob is idle (standing without a weapon drawn).
 - `is_resting` _boolean_ - A flag indicating whether the mob is resting.
+- `level` _number_ - `self` Same as `main_job_level`.
 - `main_job` _string_ - `self` The three-letter code for your main job (WAR, DRG, etc).
+- `main_job_level` _number_ - `self` Your main job level.
 - `mp` _number_ - `member` The absolute amount of MP remaining
 - `mpp` _number_ - The remaining MP percent, a whole number from 0 to 100 inclusive.
 - `name` _string_ - The display name of this mob.
-- `sub_job` _string_ - `self` The three-letter code for your subjob (DRK, SAM, etc). 
+- `sub_job` _string_ - `self` The three-letter code for your subjob (DRK, SAM, etc). This will be nil if you have no subjob.
+- `sub_job_level` _number_ - `self` Your subjob level. This will be nil if you have no subjob.
 - `tp` _number_ - `member` The amount of TP.
 - `x` _number_ - The X component of the mob's position in the zone.
 - `y` _number_ - The Y component of the mob's position in the zone.
