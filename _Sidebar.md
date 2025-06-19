@@ -2,4 +2,4 @@
 - [[Functions]]
 - [[Symbols]]
 
-Return to [[wiki home|home]].
+Return to [[wiki home|home]]
