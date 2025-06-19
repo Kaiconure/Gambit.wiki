@@ -35,11 +35,11 @@ The following is a listing of the top-level symbols available for use in your ga
   - _**pinfo** (table)_
   - _**self** (mob)_ - Yourself. The same as `me`.
   - _**settings** (table)_
-  - _**skillchain_trigger_time** (number)_
-  - _**state_time** (number)_
+  - _**skillchain_trigger_time** (number)_ - Relative to `time` below, this represents the instant at which the most recent skillchain was fired. If there is no active skillchain, it will be 0.
+  - _**state_time** (number)_ - The number of seconds Gambit has been in the current action state (`battle`, `pull`, etc).
   - _**strategy** (string)_
   - _**t** (mob)_ - The mob that you are currently engaged with  (_not_ the same as `<t>` in-game; more closely related to `<bt>`). May be used interchangeably with `bt`. In Gambit, the `cursor` symbol is most closely related to `<t>`.
-  - _**time** (number)_
+  - _**time** (number)_ - This is the number of seconds (fractional) since some consistent reference time in the past when Gambit was first loaded. The specific value is irrelevant, and it should only be used to measure intervals between two time values. Generally speaking, you should _not_ really have to worry about this.
   - _**vars** (table)_
   - _**weather** (table)_
   - _**weather_element** (string)_ - One of `Fire`, `Ice`, `Wind`, `Earth`, `Lightning`, `Water`, `Light`, `Dark`, or `None`. Refer to elements.lua.
