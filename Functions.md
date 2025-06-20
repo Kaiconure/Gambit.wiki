@@ -24,8 +24,8 @@
  - [[cancelBuff|functions/cancelBuff]]
  - [[cancelFollow|functions/cancelFollow]]
  - [[cancelRest|functions/cancelRest]]
- - [[canOpenSC|functions/canOpenSC]]
- - [[canOpenSkillchain|functions/canOpenSkillchain]]
+ - ~[[canOpenSC|functions/canOpenSC]]~
+ - ~[[canOpenSkillchain|functions/canOpenSkillchain]]~
  - [[canRangedAttack|functions/canRangedAttack]]
  - [[canRA|functions/canRA]]
  - [[canShoot|functions/canShoot]]
