@@ -3,6 +3,8 @@
 ### Description
 Information about a phantom roll.
 
+#### See also: [[getLatestRoll|functions/getLatestRoll]]
+
 ### Fields
 - `count` _number_ - The current roll number.
 - `id` _number_ - The numeric id of the specific roll used.
