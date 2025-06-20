@@ -9,7 +9,7 @@ The following is a listing of the top-level symbols available for use in your ga
   - **constants** _table_
   - **cursor** _[[mob|types/mob]]_ - The mob that your in-game target cursor is currently positioned on.
   - **game_info** _table_
-  - **game_time** _table_ - A table with the following properties available:
+  - **game_time** _[[game_time|type/game_time]]_ - A table with the following properties available:
     - `day` - The id of the current day. Refer to days.lua.
     - `day_element` - One of `Fire`, `Ice`, `Wind`, `Earth`, `Lightning`, `Water`, `Light`, or `Dark`. Refer to elements.lua.
     - `day_name` - The name of the current Vana'diel day (`Firesday`, `Earthsday`, `Watersday`, `Windsday`, `Iceday`, `Lightningday`, `Lightsday`, or 
