@@ -1,4 +1,5 @@
 ### Navigation
-- [[Functions]]
-- [[Symbols]]
-- [[Types]]
+- [[Home]]
+  - [[Functions]]
+  - [[Symbols]]
+  - [[Types]]
