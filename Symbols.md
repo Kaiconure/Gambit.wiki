@@ -21,7 +21,7 @@ The following is a listing of the top-level symbols available for use in your ga
   - **p0-p5** _[[mob|types/mob]]_
   - **party_count** _number_ - The number of members in your party (including trusts). This will result in `1` if you are playing solo.
   - **party_leader** _[[mob|types/mob]]_ - The leader of your party. This will always be you (`me`) when playing solo.
-  - **party_weapon_skill** _[[weapon_skill|type/weapon_skill]]_ - The weapon skill that is active on your current target, if it's still within the skillchaining window. Typically used in conjunction with a variant of the `partyUsingWeaponSkill` function.
+  - **party_weapon_skill** _[[weapon_skill|types/weapon_skill]]_ - The weapon skill that is active on your current target, if it's still within the skillchaining window. Typically used in conjunction with a variant of the `partyUsingWeaponSkill` function.
     - `name` - The name of the weapon skill, such as `Tachi: Kasha`, `Ascetic's Fury`, or `Savage Blade`.
     - `skillchains` - The list of skillchain elements associated with this weapon skill, as shown in the description.
   - **pet** _[[mob|types/mob]]_ - Your pet/avatar/puppet/luopan, if any.
