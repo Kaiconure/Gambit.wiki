@@ -28,7 +28,7 @@ The following is a listing of the top-level symbols available for use in your ga
   - **pinfo** _table_
   - **self** _[[mob|types/mob]]_ - Yourself. The same as `me`.
   - **settings** _table_
-  - **skillchain** _[[skillchain|type/skillchain]]_ - The skillchain that is active on your current target, if any. Typically used with a variant of the `skillchaining` function.
+  - **skillchain** _[[skillchain|types/skillchain]]_ - The skillchain that is active on your current target, if any. Typically used with a variant of the `skillchaining` function.
   - _**state_time** (number)_ - The number of seconds Gambit has been in the current action state (`battle`, `pull`, etc).
   - **strategy** _string_
   - **t** _[[mob|types/mob]]_ - The mob that you are currently engaged with  (_not_ the same as `<t>` in-game; more closely related to `<bt>`). May be used interchangeably with `bt`. In Gambit, the `cursor` symbol is most closely related to `<t>`.
