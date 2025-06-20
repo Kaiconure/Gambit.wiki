@@ -9,15 +9,7 @@ The following is a listing of the top-level symbols available for use in your ga
   - **constants** _table_
   - **cursor** _[[mob|types/mob]]_ - The mob that your in-game target cursor is currently positioned on.
   - **game_info** _table_
-  - **game_time** _[[game_time|type/game_time]]_ - A table with the following properties available:
-    - `day` - The id of the current day. Refer to days.lua.
-    - `day_element` - One of `Fire`, `Ice`, `Wind`, `Earth`, `Lightning`, `Water`, `Light`, or `Dark`. Refer to elements.lua.
-    - `day_name` - The name of the current Vana'diel day (`Firesday`, `Earthsday`, `Watersday`, `Windsday`, `Iceday`, `Lightningday`, `Lightsday`, or 
-`Darksday`). Refer to days.lua.
-    - `hour` - The current Vana'diel hour.
-    - `minute` - The minute within the current Vana'diel hour.
-    - `tomorrow` - The id of the next day after today (tomorrow). Refer to days.lua.
-    - `yesterday` - The id of the day before today (yesterday). Refer to days.lua.
+  - **game_time** _[[game_time|type/game_time]]_
   - **jobPoints** _number_ - The number of job points you have. This has the potential to be unreliable immediately after an addon load (`//lua r gambit`), as it is dependent on a network packet.
   - **me** _[[mob|types/mob]]_ - This is a reference to yourself.
   - **meritPoints** _number_ - The number of merit points you have. This has the potential to be unreliable immediately after an addon load (`//lua r gambit`), as it is dependent on a network packet.
@@ -29,15 +21,14 @@ The following is a listing of the top-level symbols available for use in your ga
   - **p0-p5** _[[mob|types/mob]]_
   - **party_count** _number_ - The number of members in your party (including trusts). This will result in `1` if you are playing solo.
   - **party_leader** _[[mob|types/mob]]_ - The leader of your party. This will always be you (`me`) when playing solo.
-  - **party_weapon_skill** _table_ - The weapon skill that is active on your current target, if it's still within the skillchaining window. Typically used in conjunction with a variant of the `partyUsingWeaponSkill` function.
+  - **party_weapon_skill** _[[weapon_skill|type/weapon_skill]]_ - The weapon skill that is active on your current target, if it's still within the skillchaining window. Typically used in conjunction with a variant of the `partyUsingWeaponSkill` function.
     - `name` - The name of the weapon skill, such as `Tachi: Kasha`, `Ascetic's Fury`, or `Savage Blade`.
     - `skillchains` - The list of skillchain elements associated with this weapon skill, as shown in the description.
   - **pet** _[[mob|types/mob]]_ - Your pet/avatar/puppet/luopan, if any.
   - **pinfo** _table_
   - **self** _[[mob|types/mob]]_ - Yourself. The same as `me`.
   - **settings** _table_
-  - **skillchain** _table_ - The skillchain that is active on your current target, if any. Typically used with a variant of the `skillchaining` function.
-    - `name` - The name of the skillchain, such as `Light`, `Darkness`, or `Fusion`.
+  - **skillchain** _[[skillchain|type/skillchain]]_ - The skillchain that is active on your current target, if any. Typically used with a variant of the `skillchaining` function.
   - _**state_time** (number)_ - The number of seconds Gambit has been in the current action state (`battle`, `pull`, etc).
   - **strategy** _string_
   - **t** _[[mob|types/mob]]_ - The mob that you are currently engaged with  (_not_ the same as `<t>` in-game; more closely related to `<bt>`). May be used interchangeably with `bt`. In Gambit, the `cursor` symbol is most closely related to `<t>`.
