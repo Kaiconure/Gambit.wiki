@@ -1,9 +1,9 @@
 # Functions
-## hasEffect([target,] arguments)<br>hasBuff([target,] arguments)
+## hasEffect([target,] effects)<br>hasBuff([target,] effects)
 
 ### Parameters
 - `target` _[[mob|types/mob]]_ - The mob to check for the given effects. If not specified, `me` (yourself) will be used explicitly.
-- `arguments` _array_ | _argument list_ - The name or numeric id of one or more buffs to check.
+- `effects` _array_ | _argument list_ - The name or numeric id of one or more effects to check.
 
 ### Returns
 Returns truthy when one of the specified buffs is found on the target mob.
