@@ -17,6 +17,8 @@ On success, the following context symbols become available:
 ### Description
 Determines if the target has the effects of any of the specified abilities. Note that this can sometimes lead to issues with abilities that drop multiple effects, such as _Bad Breath_ or _Spectral Jig_.
 
+It's worth noting that _some_ spells and abilities are named similarly to their effect. For example, "Sleep" is both a spell and an effect. However, both "Sleep II" (spell) and "Dream Flower" (mob ability or BLU spell) can _also_ cause the same "Sleep" effect. 
+
 #### See also: [[hasEffect|functions/hasEffect]]
 
 ### Samples
