@@ -1,5 +1,5 @@
 # Functions
-## waitSkillchain([seconds])
+## waitSkillchain([seconds])<br>waitSC([seconds])
 
 ### Parameters
 - `seconds` _number_ - The number of seconds to wait, capped at ~8 seconds for skillchaining purposes. If no value is provided, the configured skillchain delay will be used instead.
