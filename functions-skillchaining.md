@@ -1,6 +1,5 @@
 # Functions
-## skillchaining([names])
-## skillchaining2([names])
+## skillchaining([names])<br>skillchaining2([names])
 
 ### Parameters
 - `names` _string array_ - The list of skillchain names to check. If no names are specified, any skillchain will be detected.
