@@ -16,7 +16,7 @@ On success, the following context symbols become available:
 ### Description
 Determines if a skillchain of a matching type is active. The "2" variant only returns true if the skillchain delay has elapsed.
 
-#### See also: [[partyUsingWeaponSkill|functions/partyUsingWeaponSkill]], [[waitSkillchain|functions/waitSkillchain]], [[waitSkillchainWithAbility|functions/waitSkillchainWithAbility]]
+#### See also: [[partyUsingWeaponSkill|functions/partyUsingWeaponSkill]], [[waitSkillchain|functions/waitSkillchain]], [[waitSkillchainWithAbility|functions/waitSkillchain]]
 
 ### Samples
 ```
