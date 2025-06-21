@@ -5,16 +5,16 @@
 - `names` _string array_ - The list of skillchain names to check. If no names are specified, any skillchain will be detected.
 
 ### Returns
-Returns truthy when one a matching skillchain is detected.
+Returns truthy when a matching skillchain is detected.
 
 ### Side-effects
 On success, the following context symbols become available:
 
- - `skillchain` _[[skillchain|types/skillchain]]_ - The skillchain that was matched.
  - `party_weapon_skill` _[[weapon_skill|types/weapon_skill]]_ - The weapon skill that triggered the skillchain.
+ - `skillchain` _[[skillchain|types/skillchain]]_ - The skillchain that was matched.
 
 ### Description
-Determines if a skillchain of a matching type is active. The "2" variant only returns true if the skillchain delay has ellapsed.
+Determines if a skillchain of a matching type is active. The "2" variant only returns true if the skillchain delay has elapsed.
 
 #### See also: [[partyUsingWeaponSkill|functions/partyUsingWeaponSkill]], [[waitSkillchain|functions/waitSkillchain]], [[waitSkillchainWithAbility|functions/waitSkillchainWithAbility]]
 
