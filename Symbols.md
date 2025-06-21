@@ -1,5 +1,5 @@
 # Symbols
-The following is a listing of the top-level symbols available for use in your gambits._**
+The following is a listing of the top-level symbols available for use in your gambits.
 
   - **a10-a15** _[[mob|types/mob]]_ - Alliance #1, members 0-5. Only available when you have an alliance.
   - **a20-a25** _[[mob|types/mob]]_ - Alliance #2, members 0-5. Only available when you have an alliance with two other parties.
