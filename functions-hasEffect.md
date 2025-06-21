@@ -1,5 +1,5 @@
 # Functions
-## hasEffect([target,] arguments)
+## hasEffect([target,] arguments)<br>hasBuff([target,] arguments)
 
 ### Parameters
 - `target` _[[mob|types/mob]]_ - The mob to check for the given effects. If not specified, `me` (yourself) will be used explicitly.
