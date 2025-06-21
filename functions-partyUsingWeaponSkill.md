@@ -16,7 +16,7 @@ On success, the following context symbols become available:
 ### Description
 Determines if a weapon skill of a matching name is active. The "2" variant only returns true if the skillchain delay has elapsed.
 
-#### See also: [[skillchaining|functions/skillchaining]], [[waitSkillchain|functions/waitSkillchain]], [[waitSkillchainWithAbility|functions/waitSkillchain]]
+#### See also: [[skillchaining|functions/skillchaining]], [[waitSkillchain|functions/waitSkillchain]], [[waitSkillchainWithAbility|functions/waitSkillchainWithAbility]]
 
 ### Samples
 ```
