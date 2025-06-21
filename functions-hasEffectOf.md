@@ -1,5 +1,5 @@
 # Functions
-## hasEffectOf([target,] abilities)<br>hasBuff([target,] abilities)
+## hasEffectOf([target,] abilities)
 
 ### Parameters
 - `target` _[[mob|types/mob]]_ - The mob to check for the given effects. If not specified, `me` (yourself) will be used explicitly.
