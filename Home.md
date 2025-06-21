@@ -7,4 +7,4 @@ Leave a message if you have questions. For now, you can view the very limited in
 - [[Functions]] - Functions available for use in your gambits.
 - [[Symbols]] - Top-level symbols available for use in your gambits. Note that use of certain functions will make additional symbols available to you within a given action.
 - [[Types]] - Various reusable data types provided by Gambit.
-- [[Imports]] - You don't need to define everything on your own! Import any one of the large number of pre-defined gambits for ease of use.
+- [[Imports]] - You don't need to define everything on your own! Easily import what you need from the large range of pre-defined rules that ship with Gambit.
