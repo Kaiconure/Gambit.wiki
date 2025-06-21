@@ -1,5 +1,5 @@
 # Functions
-## waitSkillchainWithAbility([abilityCount])
+## waitSkillchainWithAbility([abilityCount])<br>waitSCWithAbility([abilityCount])
 
 ### Parameters
 - `abilityCount` _number_ - The number of abilities to account for. Assumes one ability if not specified.
