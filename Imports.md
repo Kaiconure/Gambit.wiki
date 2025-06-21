@@ -1,0 +1,78 @@
+# Standard Imports
+The following is a listing of the standard imports provided by Gambit.
+
+- abilities
+  - use-convert
+  - use-cover
+  - use-provoke
+  - use-rolls
+- abyssea
+  - blue-proc
+  - red-proc
+  - yellow-proc
+- buffs
+  - boost-dex-cycle
+  - flurry-cycle
+  - haste-cycle
+  - keep-aquaveil
+  - keep-aspir-samba
+  - keep-baraero
+  - keep-barblizzard
+  - keep-barfire
+  - keep-barstone
+  - keep-barthunder
+  - keep-barwater
+  - keep-drain-samba
+  - keep-enaero
+  - keep-enblizzard
+  - keep-enfire
+  - keep-enlight
+  - keep-enstone
+  - keep-enthunder
+  - keep-enwater
+  - keep-haste-samba
+  - keep-phalanx
+  - keep-stoneskin
+  - keep-temper
+  - refresh-cycle
+  - regen-cycle
+- debuffs
+  - keep-addle
+  - keep-bio
+  - keep-blind
+  - keep-dia
+  - keep-distract
+  - keep-frazzle
+  - keep-inundation
+  - keep-paralyze
+  - keep-silence
+  - keep-slow
+- heals
+  - backup-cure-sequence
+  - emergency-cure-sequence
+  - main-cure-sequence
+  - remove-doom
+  - remove-sleep
+- macros
+  - skillchaining
+- nukes
+  - black-magic-burst
+  - black-magic-nuke
+  - use-aspir
+- reactions
+  - face-away
+  - use-stun
+- roles
+  - bardic
+- ws
+  - terminal-reset
+- common-consumables
+- configuration
+- ensure-trusts
+- follow-leader
+- frontline-camper
+- frontline-engagement
+- homepoint-on-death
+- keep-ammo
+- use-xp-cp-rings
+- waypoints-ex
