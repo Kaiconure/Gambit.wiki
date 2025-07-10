@@ -34,6 +34,7 @@ The following is a listing of the top-level symbols available for use in your ga
   - **t** _[[mob|types/mob]]_ - The mob that you are currently engaged with  (_not_ the same as `<t>` in-game; more closely related to `<bt>`). May be used interchangeably with `bt`. In Gambit, the `cursor` symbol is most closely related to `<t>`.
   - **time** _number_ - This is the number of seconds (fractional) since some consistent reference time in the past when Gambit was first loaded. The specific value is irrelevant, and it should only be used to measure intervals between two time values. Generally speaking, you should _not_ really have to worry about this.
   - **vars** _table_
+  - **waiting_for_trusts** - Evaluates to true if you have trusts that are not currently engaged in battle. Non-interactive trusts (Kupofried, for example) will not trigger this symbol.
   - **weather** _table_
   - **weather_element** _string_ - One of `Fire`, `Ice`, `Wind`, `Earth`, `Lightning`, `Water`, `Light`, `Dark`, or `None`. Refer to elements.lua.
   - **weather_id** _number_
