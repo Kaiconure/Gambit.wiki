@@ -22,6 +22,7 @@
  - [[canAlignRear|functions/canAlignRear]]
  - [[canAlign|functions/canAlign]]
  - [[cancelBuff|functions/cancelBuff]]
+ - [[cancelBuffOf|functions/cancelBuffOf]]
  - [[cancelFollow|functions/cancelFollow]]
  - [[cancelRest|functions/cancelRest]]
  - ~[[canOpenSC|functions/canOpenSC]]~
