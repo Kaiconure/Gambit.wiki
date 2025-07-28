@@ -68,6 +68,7 @@
  - [[findItem|functions/findItem]]
  - [[findMobs|functions/findMobs]]
  - [[findMob|functions/findMob]]
+ - [[findNextMob|functions/findNextMob]]
  - [[findPlayer|functions/findPlayer]]
  - [[findUnequippedItem|functions/findUnequippedItem]]
  - [[findUsableItem|functions/findUsableItem]]
